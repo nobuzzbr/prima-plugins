@@ -1,0 +1,18 @@
+{
+  "name": "prima",
+  "owner": {
+    "name": "PRIMA",
+    "url": "https://prima.build"
+  },
+  "metadata": {
+    "description": "PRIMA's plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "prima",
+      "source": "./plugins/prima",
+      "description": "Make construction AI flyover films, steer their camera plan, and order and share digital twins in PRIMA from Claude Code.",
+      "version": "1.0.0"
+    }
+  ]
+}

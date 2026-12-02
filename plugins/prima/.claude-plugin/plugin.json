@@ -1,0 +1,20 @@
+{
+  "name": "prima",
+  "displayName": "PRIMA",
+  "version": "1.0.0",
+  "description": "Make construction AI flyover films, steer their camera plan, and order and share digital twins in PRIMA from Claude Code.",
+  "author": {
+    "name": "PRIMA",
+    "url": "https://prima.build"
+  },
+  "homepage": "https://prima.build",
+  "privacyPolicyUrl": "https://prima.build/privacidade.html",
+  "repository": "https://github.com/nobuzzbr/prima-plugins",
+  "keywords": [
+    "construction",
+    "digital-twin",
+    "video",
+    "flyover",
+    "mcp"
+  ]
+}

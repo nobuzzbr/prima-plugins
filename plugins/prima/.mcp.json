@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prima": {
+      "type": "http",
+      "url": "https://prima.build/api/mcp"
+    }
+  }
+}
